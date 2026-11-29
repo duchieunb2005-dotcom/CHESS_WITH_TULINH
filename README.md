@@ -1,6 +1,6 @@
 # Chess Analyzer – ASP.NET Core MVC (C#)
 
-Ứng dụng phân tích và đánh giá nước đi cờ vua được xây dựng hoàn toàn theo chuẩn **ASP.NET Core MVC (.NET 10 / C#)**, mở thẳng bằng **Visual Studio** qua file `ChessAnalyzer.sln` và bấm **F5** để chạy — không cần cài Node.js hay gõ lệnh `npm`.
+Ứng dụng phân tích và đánh giá nước đi cờ vua.
 
 ## Cấu trúc thư mục MVC
 
